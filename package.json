@@ -21,7 +21,7 @@
   "author": "TypingMind",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "chalk": "^4.1.2",
     "cors": "^2.8.5",
     "express": "^4.22.3",
@@ -32,10 +32,5 @@
   },
   "devDependencies": {
     "prettier": "^3.5.3"
-  },
-  "pnpm": {
-    "overrides": {
-      "cross-spawn": "^7.1.1"
-    }
   }
 }
